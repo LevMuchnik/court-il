@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(tree:*)",
+      "Bash(ls:*)",
+      "Bash(cd E:\\\\Projects\\\\Lev\\\\Law&Order\\\\SupremeCourtPythonLibrary\\\\court-il:*)",
+      "Bash(head:*)",
+      "Bash(wc:*)",
+      "Bash(tail:*)",
+      "Bash(cd \"E:/Projects/Lev/Law&Order/SupremeCourtPythonLibrary/court-il\" && uv run pytest --co -q 2>&1)",
+      "Bash(cd \"E:/Projects/Lev/Law&Order/SupremeCourtPythonLibrary/court-il\" && uv run pytest tests/test_utils.py tests/test_parsing.py tests/test_dataset.py tests/test_filters.py -v 2>&1)",
+      "Bash(cd \"E:/Projects/Lev/Law&Order/SupremeCourtPythonLibrary/court-il\" && uv run pytest tests/test_entities.py tests/test_network.py tests/test_panel.py -v 2>&1)",
+      "Bash(cd \"E:/Projects/Lev/Law&Order/SupremeCourtPythonLibrary/court-il\" && uv run pytest tests/test_entities_llm.py -v 2>&1)",
+      "Bash(cd \"E:/Projects/Lev/Law&Order/SupremeCourtPythonLibrary/court-il\" && uv run pytest tests/test_stats.py tests/test_nlp.py -v 2>&1)",
+      "Bash(cd \"E:/Projects/Lev/Law&Order/SupremeCourtPythonLibrary/court-il\" && uv run pytest tests/test_viz.py -v 2>&1)",
+      "Bash(cd \"E:/Projects/Lev/Law&Order/SupremeCourtPythonLibrary/court-il\" && uv run ruff check court_il/ 2>&1)",
+      "Bash(cd \"E:/Projects/Lev/Law&Order/SupremeCourtPythonLibrary/court-il\" && uv run mypy court_il/ 2>&1)",
+      "Bash(cd \"E:/Projects/Lev/Law&Order/SupremeCourtPythonLibrary/court-il\" && uv run pytest --tb=short -q 2>&1)",
+      "Bash(cd \"E:/Projects/Lev/Law&Order/SupremeCourtPythonLibrary/court-il\" && uv build 2>&1)",
+      "Bash(cd:*)"
+    ]
+  }
+}

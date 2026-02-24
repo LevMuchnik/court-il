@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "court-il"
+version = "0.1.0"
+description = "Researcher-friendly access to ~750,000 Israeli Supreme Court documents"
+requires-python = ">=3.10"
+license = "MIT"
+keywords = ["israel", "supreme-court", "legal", "nlp", "hebrew"]
+dependencies = [
+    "pandas>=2.2",
+    "pyarrow>=10.0",
+    "huggingface-hub>=0.14",
+    "beautifulsoup4>=4.12",
+    "networkx>=3.0",
+    "matplotlib>=3.7",
+    "numpy>=1.24",
+    "tqdm>=4.60",
+]
+
+[project.optional-dependencies]
+nlp = ["transformers>=4.30", "torch>=2.0"]
+stats = ["scipy>=1.10", "statsmodels>=0.14", "linearmodels>=5.0"]
+ner = ["litellm>=1.40"]
+all = ["court-il[nlp,stats,ner]"]
+dev = ["pytest>=7.0", "pytest-cov", "ruff", "mypy", "jupyter"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = false
+warn_unused_configs = true
+disallow_untyped_defs = false
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
